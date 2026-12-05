@@ -9,10 +9,23 @@ public class CalculadoraPedidoTest {
     void deveCalcularSubtotalTestQuandoPrecoDezEQuantidadeTres(){
         //o que são tres AAA  no testes?
     //arrange:preparar e organizar o cenario de teste calculadora
-        CaculadoraPedido calculadora=new CaculadoraPedido();
+        CalculadoraPedido calculadora=new CalculadoraPedido();
         double subtotal= calculadora.calcularSubtotal(10.00,3);
-
         assertEquals(30.00,subtotal,0.001);
+    }
+    @Test
+    void deveCalcularSubtotalQuandoprecoDesenoveENoventaQuantidadeDois(){
+        CalculadoraPedido calculadora = new CalculadoraPedido();
+        double subtotal= calculadora.calcularSubtotal(19.90,2);
+        assertEquals(39.80,subtotal,0.001);
+    }
+
+    @Test
+    void deveCalcularSubtotalQuandoPrecoDozeCinquentaQuantidadeDois(){
+        CalculadoraPedido calculadora = new CalculadoraPedido ();
+        double subtotal = calculadora.calcularSubtotal(19.90,2);
+        assertEquals (39.80,000.1);
+
     }
 
 }
