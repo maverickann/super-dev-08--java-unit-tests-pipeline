@@ -2,7 +2,7 @@ name: Build Java
 
 jobs:
   build-aplicacacao:
-    runs-on:ubuntu-latest
-  steps:
-    -name:Clonar o projeto
-     uses:actions/checkout@v7
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clonar o projeto
+        uses: actions/checkout@v7
