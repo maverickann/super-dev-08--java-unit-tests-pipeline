@@ -1,5 +1,9 @@
 name: Build Java
+#quando o workflows roda
 
+on:
+  push: #a acada push,em qualquer branch
+  workflow_dispatch: # e tambem pelo botao "run workflow" na aba actions
 jobs:
   build-aplicacacao:
     runs-on: ubuntu-latest
